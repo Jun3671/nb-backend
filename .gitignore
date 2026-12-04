@@ -51,9 +51,9 @@ target/
 !**/src/test/**/target/
 
 ### Environment ###
-src/main/resources/.env
-.env.local
-.env.*.local
+.env
+.env.*
+!.env.example
 
 ### Logs ###
 *.log
